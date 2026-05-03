@@ -1,0 +1,20 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Java / Maven
+target/
+*.jar
+*.war
+*.class
+.mvn/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.suo
+*.user
+*.log
